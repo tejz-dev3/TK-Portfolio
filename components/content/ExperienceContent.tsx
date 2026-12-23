@@ -32,7 +32,7 @@ const experiences = [
     ],
   },
   {
-    company: "Speroware Technologies",
+    company: "Signovate Technologies",
     role: "Frontend Developer",
     period: "May 2022 – Jun 2024",
     status: "past",

@@ -33,7 +33,7 @@ export default function Footer() {
             {[
               { label: "Github", href: "https://github.com/tejz-dev3", icon: GithubIcon },
               { label: "LinkedIn", href: "https://www.linkedin.com/in/tejaswini-k-a4561122a/", icon: LinkedinIcon },
-              { label: "Twitter", href: "https://twitter.com", icon: TwitterIcon },
+              { label: "Twitter", href: "https://x.com/Aswini_389", icon: TwitterIcon },
               {
                 label: "Email",
                 href: GMAIL_COMPOSE_HREF,

@@ -24,27 +24,27 @@ export default function Home() {
       <div className="relative z-10 w-full bg-transparent">
         
         {/* About Section */}
-        <Section id="about" title="01 // About Me">
+        <Section id="about" title="01 About Me">
           <AboutContent />
         </Section>
 
         {/* Experience Section */}
-        <Section id="experience" title="02 // Experience" dark>
+        <Section id="experience" title="02 Experience" dark>
           <ExperienceContent />
         </Section>
 
         {/* Skills Section */}
-        <Section id="skills" title="03 // Core Expertise">
+        <Section id="skills" title="03 Skills">
           <SkillsContent />
         </Section>
 
         {/* Projects Section */}
-        <Section id="projects" title="04 // Selected Works" dark>
+        <Section id="projects" title="04 Projects" dark>
           <ProjectsContent />
         </Section>
 
         {/* Contact Section */}
-        <Section id="contact" title="05 // Get In Touch">
+        <Section id="contact" title="05 Get In Touch">
            <ContactContent />
         </Section>
 

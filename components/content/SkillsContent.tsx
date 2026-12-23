@@ -17,6 +17,11 @@ const skills = [
   { name: "Redux", icon: "redux", color: "764ABC" },
   { name: "Sass", icon: "sass", color: "CC6699" },
   { name: "Jest", icon: "jest", color: "C21325" },
+  { name: "Node.js", icon: "nodedotjs", color: "5FA04E" },
+  { name: "Express.js", icon: "express", color: "ffffff" },
+  { name: "MongoDB", icon: "mongodb", color: "47A248" },
+  { name: "shadcn/ui", icon: "shadcnui", color: "ffffff" },
+  { name: "CI/CD", icon: "githubactions", color: "2088FF" },
 ];
 
 export default function SkillsContent() {

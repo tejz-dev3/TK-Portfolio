@@ -44,8 +44,9 @@ export default function Hero() {
           View Projects
         </a>
         <a
-          href="/Tejaswini_Kanike.pdf"
-          download="Tejaswini_Kanike.pdf"
+          href="https://drive.google.com/file/d/1eCCzIbWo9_JP49ztdxWjKrTxFG21n5P2/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
           className="px-10 py-4 border border-white/10 text-white font-black uppercase tracking-widest rounded-2xl hover:bg-white/5 transition-colors inline-block text-center"
         >
           Download CV
